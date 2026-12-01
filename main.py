@@ -43,9 +43,10 @@ RACE_OUT_BARS = 40
 RACE_OUT_EVERY = 3
 RACE_EXIT_BARS = 5
 RACE_N_TRANCHES = 10
+NEVER = -10 ** 9  # sentinel bar index: "no tranche placed yet"
 
 _mode = None  # "dev" or "race", decided on the first batch
-_r = {"last_buy": -10 ** 9, "last_sell": -10 ** 9, "buys": 0}
+_r = {"last_buy": NEVER, "last_sell": NEVER, "buys": 0}
 
 
 def _pos_qty(state):
